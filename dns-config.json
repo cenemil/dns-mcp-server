@@ -1,0 +1,22 @@
+{
+  "dns": {
+    "servers": [
+      "8.8.8.8",
+      "8.8.4.4",
+      "1.1.1.1",
+      "1.0.0.1"
+    ],
+    "timeout": 5000,
+    "retries": 2,
+    "useTCP": false
+  },
+  "cache": {
+    "enabled": true,
+    "ttl": 300,
+    "maxSize": 1000
+  },
+  "logging": {
+    "level": "info",
+    "file": "dns-server.log"
+  }
+}
