@@ -2,6 +2,10 @@
 
 A TypeScript-based Model Context Protocol (MCP) server that provides comprehensive DNS lookup capabilities to AI assistants.
 
+<a href="https://glama.ai/mcp/servers/@cenemil/dns-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@cenemil/dns-mcp-server/badge" alt="DNS Server MCP server" />
+</a>
+
 ## Installation
 
 ### NPM Global Install
